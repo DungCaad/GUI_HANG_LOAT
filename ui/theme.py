@@ -1,0 +1,41 @@
+# theme.py
+
+# =========================
+# FONT SYSTEM
+# =========================
+
+FONT_FAMILY = "Segoe UI"
+
+FONT_SMALL = (FONT_FAMILY, 9)
+FONT_NORMAL = (FONT_FAMILY, 11)
+FONT_MEDIUM = (FONT_FAMILY, 13)
+FONT_LARGE = (FONT_FAMILY, 16, "bold")
+
+
+# =========================
+# COLOR SYSTEM
+# =========================
+
+PRIMARY = "#009AB2"
+PRIMARY_HOVER = "#006473"
+
+SECONDARY = "#5D604B"
+SECONDARY_HOVER = "#949E78"
+
+DANGER = "#F46B59"
+DANGER_HOVER = "#CA5849"
+
+TEXT_LIGHT = "#FFFFFF"
+TEXT_DARK = "#222222"
+
+BACKGROUND = "#CCCCCC"
+BACKGROUND_SECOND = "#E6E6E6"
+BACKGROUND_THIRD = "#E6E6E6"
+
+# =========================
+# BUTTON DEFAULT STYLE
+# =========================
+
+BUTTON_PADDING_X = 20
+BUTTON_PADDING_Y = 10
+BUTTON_RADIUS = 20
